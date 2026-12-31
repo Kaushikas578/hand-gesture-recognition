@@ -1,13 +1,17 @@
 # Hand Gesture Recognition (Task 04)
 
-Classifies hand gestures from images using HOG features
+Classifies 10 hand gestures from images using HOG features
 and a linear SVM.
 
-Dataset: Kaggle "LeapGestRecog" (gti-upm/leapgestrecog)
+Dataset: a preprocessed subset of 3,000 LeapGestRecog images
+from github.com/DarenAnanta/hand-gesture-cnn
 
-The model is designed to train on 8 people and test on the other 2,
-so that it is evaluated on unseen hands.
+Test accuracy: 99.2% (random 80/20 split). Similar frames from the
+same people can appear in both sets, so accuracy on new people
+is likely to be lower.
 
-Status: not yet run on the full dataset, so no results are reported.
+![Confusion matrix](confusion_matrix.png)
 
-Tools: Python, scikit-learn, scikit-image, Pillow, matplotlib
+![Sample predictions](sample_predictions.png)
+
+Tools: Python, scikit-learn, scikit-image, matplotlib
